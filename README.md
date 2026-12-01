@@ -207,3 +207,5 @@ LAUNCHWATCH_HOME=/tmp/lw .build/debug/Launchwatch   # run against a scratch data
 ## License
 
 [MIT](LICENSE)
+
+Designed by [Brijraj Rana](https://www.brijrajrana.com) and built with AI coding tools. More about Launchwatch at [brijrajrana.com/work/launchwatch](https://www.brijrajrana.com/work/launchwatch).
